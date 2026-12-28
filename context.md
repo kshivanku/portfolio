@@ -179,4 +179,4 @@ gh auth status
 
 ---
 
-*Last updated: Updated Play navigation link to the play page.*
+*Last updated: Added Thumbtack (2026 - Present) to resume work experience; Meta now 2025 - 2026.*
